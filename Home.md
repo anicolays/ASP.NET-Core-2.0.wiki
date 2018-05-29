@@ -6,7 +6,7 @@ Welcome to the ASP.NET-Core-2.0 wiki!
                           <ul>
     <p>Get started</p>
     <p>Create, Read, Update and Delete operations</p>
-    <p>Sorting, iltering, paging and grouping</p>
+    <p>Sorting, filtering, paging and grouping</p>
     <p>Migrations</p>
     <p>Create a complex date model (Создание сложной модели данных)</p>
     <p>Reading related data (Чтение связанных данных)</p>
